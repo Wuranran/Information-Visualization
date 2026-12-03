@@ -1,4 +1,4 @@
-# 3.统计图形｜RAWGraphs官方图表体系
+# 04-统计图形分析｜RAWGraphs官方图表体系
 
 本目录依据[rawgraphs-app](https://github.com/rawgraphs/rawgraphs-app/blob/master/src/charts.js)注册图表清单及[rawgraphs-charts](https://github.com/rawgraphs/rawgraphs-charts/tree/master/src)官方元数据（英文name、categories、description）整理。**中文名称与表述为研究性翻译，五大信息图类型学并非RAWGraphs官方分类。**
 
