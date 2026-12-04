@@ -14,7 +14,7 @@
 
 | 项目 | 核实结论 |
 |---|---|
-| 对应研究档案 | [PR-01 完整分析](最终设计项目/99-信息图形设计项目/外部项目研究案例/PR-01-研究卡片.md)，单图编号 PR-01-G07-C5 |
+| 对应研究档案 | [PR-01 完整分析](../外部项目研究案例/PR-01-研究卡片.md)，单图编号 PR-01-G07-C5 |
 | 作品及版本 | World Bank, Atlas of Sustainable Development Goals 2023，第7章静态原图（数据截至2020） |
 | 图名 | Uneven gains in access to electricity |
 | SDG官方指标 | 7.1.1 电力可及人口比例；WDI `EG.ELC.ACCS.ZS` |

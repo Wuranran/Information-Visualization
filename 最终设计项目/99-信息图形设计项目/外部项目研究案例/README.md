@@ -41,4 +41,4 @@
 
 ## V3.3｜PR-01世界银行2023年原始单图核验（2026-12-04）
 
-PR-01已固定世界银行SDG Atlas第7章的官方图 `Uneven gains in access to electricity`（[官网原始PNG](https://datatopics.worldbank.org/dataviz/atlas23-images/en/goal07/c5.png)）。该图**原始数据截至2020年**、主类**编年型**、视觉形式为多地区折线图，世界总体2000年78.2%、2020年90.4%，已直接核算差值**12.2个百分点**；完整21年地区CSV复算尚未完成。详情见 [V3.3单图示范分析](../../../../24份外部案例-V3.3世界银行SDG7单图可复核样板.md) 和 [PR-01研究卡片](PR-01-研究卡片.md)。
+PR-01已固定世界银行SDG Atlas第7章的官方图 `Uneven gains in access to electricity`（[官网原始PNG](https://datatopics.worldbank.org/dataviz/atlas23-images/en/goal07/c5.png)）。该图**原始数据截至2020年**、主类**编年型**、视觉形式为多地区折线图，世界总体2000年78.2%、2020年90.4%，已直接核算差值**12.2个百分点**；完整21年地区CSV复算尚未完成。详情见 [V3.3单图示范分析](../01-完整项目案例研究/PR-01-世界银行SDG7单图专题-V3.3.md) 和 [PR-01研究卡片](PR-01-研究卡片.md)。
